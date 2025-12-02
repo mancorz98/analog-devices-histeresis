@@ -219,3 +219,5 @@ __marimo__/
 *.png
 .vscode/
 *.ipynb
+pydwf-examples/
+pydwf-html-docs/
